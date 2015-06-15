@@ -5,6 +5,7 @@ A driver for 7 segment LED displays used in alarm clock radios
 I found [this page](http://electronics.stackexchange.com/questions/69440/alarm-clock-7-segment-led-display) help full.
 
 I renamed the pins:
+
 Pin | Name
 --- | ---
 1 | A
