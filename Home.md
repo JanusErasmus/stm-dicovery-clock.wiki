@@ -17,3 +17,10 @@ Pin | Name
 3 | 2
 5 | 3
 ... | ...
+
+### Segment mapping
+Here is the a table with the mapping used to display digits 1 - 4
+
+Number | D1 || D2 || D3 || D4 |
+ | A | B | A | B | A | B | A | B 
+0 | - | - | 0x68 | 0x70 | 0x380 | 0x680 | 0x3400 | 0x3800
