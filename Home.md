@@ -22,7 +22,6 @@ Pin | Name
 Here is the a table with the mapping used to display digits 1 - 4
 
 |             |          Spanning Header (Two Cells)           ||
-Header 1 | Header  2| Header 2 |
  ------------ | :-----------: | -----------: |
 Content 1      |          *Spanning Cell*        ||
 
