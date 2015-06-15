@@ -2,3 +2,4 @@
 A driver for 7 segment LED displays used in alarm clock radios
 
 ## 7 segment LED Display pin out
+I found [this page](http://electronics.stackexchange.com/questions/69440/alarm-clock-7-segment-led-display) help full.
